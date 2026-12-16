@@ -50,5 +50,13 @@ A machine learning-based system that analyzes soil parameters and recommends sui
 - Machine Learning
 
 ---
+### [E-Commerce Database Management System](https://github.com/annonyachakraborty/ecommerce-database-management-system)
 
+A relational database management system designed to manage customers, products, shopping carts, orders, and payment records.
+
+- Project Type: Academic Group Project
+- Technologies: MySQL, SQL, MariaDB, phpMyAdmin
+- Database: 9 relational tables with primary and foreign key constraints
+- Team Members: Ananya Chakraborty, Samiya Islam, Tasikul Islam
+- Status: Source Code Available
 *Committed to continuous learning and practical problem-solving.*
