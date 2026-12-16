@@ -22,25 +22,36 @@ An engineering student exploring software development, mobile applications, and 
 ![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white)
 
+
 ## Academic Projects
 
-### TeachTurn
+### [TeachTurn](https://github.com/annonyachakraborty/teach-turn)
 
 **An Intelligent Peer-to-Peer Skill Exchange Platform for University Students**
 
-A mobile application designed to facilitate collaborative learning and skill exchange among university students.
+A mobile application designed to facilitate collaborative learning and skill exchange among university students through a credit-based system.
 
 - Project Type: Final Year Capstone Project
-- Technology: Flutter, Firebase
+- Technologies: Flutter, Dart, Firebase
 - Role: Frontend Development
-- Status: Under Development
+- Status: Under Active Development
 
-### Soil Quality Detection and Crop Recommendation System
+### [Soil Quality Detection and Crop Recommendation System](https://github.com/annonyachakraborty/soil-quality-crop-recommendation)
 
-A machine learning-based system that analyzes soil parameters and recommends suitable crops.
+A machine learning-based system that analyzes soil and environmental parameters to recommend suitable crops.
 
-- Project Type: Academic Project
-- Technology: Python, Machine Learning
+- Project Type: Academic Group Project
+- Technologies: Python, Random Forest, Scikit-learn, Streamlit
+- Updated Model Test Accuracy: 99.55%
+
+### [E-Commerce Database Management System](https://github.com/annonyachakraborty/ecommerce-database-management-system)
+
+A relational database management system designed to manage customers, products, shopping carts, orders, and payment records.
+
+- Project Type: Academic Group Project
+- Technologies: MySQL, SQL, MariaDB, phpMyAdmin
+- Database: 9 relational tables
+- Status: Source Code Available
 
 ## Areas of Interest
 
@@ -51,13 +62,6 @@ A machine learning-based system that analyzes soil parameters and recommends sui
 - Machine Learning
 
 ---
-### [E-Commerce Database Management System](https://github.com/annonyachakraborty/ecommerce-database-management-system)
 
-A relational database management system designed to manage customers, products, shopping carts, orders, and payment records.
-
-- Project Type: Academic Group Project
-- Technologies: MySQL, SQL, MariaDB, phpMyAdmin
-- Database: 9 relational tables with primary and foreign key constraints
-- Team Members: Ananya Chakraborty, Samiya Islam, Tasikul Islam
-- Status: Source Code Available
 *Committed to continuous learning and practical problem-solving.*
+
