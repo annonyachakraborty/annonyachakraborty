@@ -20,6 +20,7 @@ An engineering student exploring software development, mobile applications, and 
 ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-24292F?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white)
 
 ## Academic Projects
 
